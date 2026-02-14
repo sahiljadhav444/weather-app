@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Detector</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>Weather Detector</h1>
+      <button id="locBtn" class="btn ghost" title="Use current location">📍 Use Location</button>
+    </header>
+
+    <section class="card">
+      <div class="search">
+        <input
+          id="cityInput"
+          type="text"
+          placeholder="Enter city name (e.g., Pune)"
+          autocomplete="off"
+          aria-label="City name"
+        />
+        <button id="searchBtn" class="btn primary">Search</button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div id="result" class="result hidden">
+        <div class="header-row">
+          <div>
+            <h2 id="cityName">—</h2>
+            <p id="updatedAt" class="muted">—</p>
+          </div>
+          <img id="icon" alt="Weather icon" class="icon" />
+        </div>
+
+        <div class="temp-row">
+          <div class="temp">
+            <span id="tempValue">—</span><span class="unit">°C</span>
+          </div>
+          <div class="desc" id="desc">—</div>
+        </div>
+
+        <div class="grid">
+          <div class="kv">
+            <span class="k">Feels like</span>
+            <span class="v" id="feelsLike">— °C</span>
+          </div>
+          <div class="kv">
+            <span class="k">Humidity</span>
+            <span class="v" id="humidity">— %</span>
+          </div>
+          <div class="kv">
+            <span class="k">Wind</span>
+            <span class="v" id="wind">— m/s</span>
+          </div>
+          <div class="kv">
+            <span class="k">Pressure</span>
+            <span class="v" id="pressure">— hPa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer muted">
+      <span>Data by OpenWeather</span>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
